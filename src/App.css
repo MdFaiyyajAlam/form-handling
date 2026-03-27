@@ -338,12 +338,28 @@
   color: var(--text-h);
 }
 
+.basic-validation-form .form-error {
+  margin: 2px 0 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #dc2626;
+  background: rgba(220, 38, 38, 0.08);
+  border: 1px solid rgba(220, 38, 38, 0.25);
+}
+
 .beautiful-form input:focus,
 .beautiful-form textarea:focus {
   outline: none;
   border-color: var(--accent);
   box-shadow: 0 0 0 4px var(--accent-bg);
   transform: translateY(-1px);
+}
+
+.basic-validation-form input:invalid,
+.basic-validation-form textarea:invalid {
+  border-color: rgba(220, 38, 38, 0.6);
 }
 
 .beautiful-form button {
@@ -383,5 +399,11 @@
   .beautiful-form select,
   .advanced-form .choice-pill {
     background: rgba(255, 255, 255, 0.03);
+  }
+
+  .basic-validation-form .form-error {
+    color: #fca5a5;
+    background: rgba(252, 165, 165, 0.08);
+    border-color: rgba(252, 165, 165, 0.3);
   }
 }
